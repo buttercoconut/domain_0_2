@@ -1,0 +1,27 @@
+# .gitignore for backend
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.env.*
+*.sqlite
+*.db
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.egg-info/
+build/
+dist/
+*.egg
+*.whl
+
+# Docker
+.docker/
+
+# IDEs
+.vscode/
+.idea/

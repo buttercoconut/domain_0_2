@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>과외 학생 관리</title>
+    <style>
+        body {font-family: Arial, sans-serif; margin: 20px;}
+        table {border-collapse: collapse; width: 100%; margin-top: 10px;}
+        th, td {border: 1px solid #ddd; padding: 8px; text-align: left;}
+        th {background-color: #f2f2f2;}
+        button {margin-right: 5px;}
+    </style>
+</head>
+<body>
+    <h1>과외 학생 관리</h1>
+    <div>
+        <label>이름: <input type="text" id="name" /></label>
+        <label>나이: <input type="number" id="age" /></label>
+        <label>학년: <input type="text" id="grade" /></label>
+        <button id="addBtn">추가</button>
+    </div>
+    <table id="studentTable">
+        <thead>
+            <tr><th>ID</th><th>이름</th><th>나이</th><th>학년</th><th>작업</th></tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+    <script src="app.js"></script>
+</body>
+</html>
